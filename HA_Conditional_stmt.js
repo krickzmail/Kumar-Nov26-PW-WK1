@@ -1,0 +1,26 @@
+function launchBrowser(browserName){
+    if(browserName === "chrome"){
+        console.log("Launching Chrome Browser")
+    } else{
+        console.log("Launching other Browser")
+    }
+}
+
+function runTests(testType){
+    switch(testType){
+        case "smoke":
+            console.log("Running Smoke Tests")
+            break
+        case "sanity":
+            console.log("Running sanity Tests")
+            break
+        case "regression":
+            console.log("Running Regression Tests")
+            break
+        default:
+            console.log("Running Smoke Tests")
+    }
+}
+
+launchBrowser("Opera")
+runTests("sanity")
