@@ -1,5 +1,6 @@
 function lengthofLastWords(s) {
-    let words = s.split(" ")
+    //let words = s.split(" ")
+    let words = s.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
     let lastWord = words[words.length - 1] //words[1]
@@ -10,7 +11,7 @@ lengthofLastWords("Hello World")
 
 
 function lengthofFlymeString(t) {
-    words = t.trim().split(/\s+/)
+    let words = t.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
     let lastword = words[words.length - 1]
@@ -20,12 +21,12 @@ function lengthofFlymeString(t) {
 
 
 function isItAnangram(s1, s2) {
-    let str1 = s1.toLowerCase()
+    let str1 = s1.toLowerCase().replace(/\s/g, "")
     console.log(str1)
     let sortstr1 = str1.split("").sort().join("")
     console.log(sortstr1)
 
-    let str2 = s2.toLowerCase()
+    let str2 = s2.toLowerCase().replace(/\s/g, "")
     console.log(str2)
     let sortstr2 = str2.split("").sort().join("")
     console.log(sortstr2)
@@ -38,3 +39,4 @@ function isItAnangram(s1, s2) {
 
 } isItAnangram("listen", "silent")
 isItAnangram("hello", "world")
+isItAnangram("dormitory", "dirty room")
