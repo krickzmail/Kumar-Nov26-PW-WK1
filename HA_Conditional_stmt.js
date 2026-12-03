@@ -1,5 +1,5 @@
 function launchBrowser(browserName){
-    if(browserName === "chrome"){
+    if(browserName.toLowerCase() === "chrome"){
         console.log("Launching Chrome Browser")
     } else{
         console.log("Launching other Browser")
@@ -18,9 +18,9 @@ function runTests(testType){
             console.log("Running Regression Tests")
             break
         default:
-            console.log("Running Smoke Tests")
+            console.log("Unknown test type")
     }
 }
 
-launchBrowser("Opera")
-runTests("sanity")
+launchBrowser("ChroME")
+runTests("ABC")
