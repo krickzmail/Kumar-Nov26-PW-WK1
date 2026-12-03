@@ -3,7 +3,7 @@ function lengthofLastWords(s) {
     let words = s.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
-    let lastWord = words[words.length - 1] //words[1]
+    let lastWord = words[words.length - 1] 
     console.log(lastWord)
     console.log(lastWord.length)
 }
