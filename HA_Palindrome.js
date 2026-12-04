@@ -11,7 +11,7 @@ function palindrome(str){
         console.log("Given string is not a palindrome")
     }
 }
-//palindrome("madam")
-//palindrome("MaDam")
-//palindrome("testleaf")
+palindrome("madam")
+palindrome("MaDam")
+palindrome("testleaf")
 palindrome("nurses run");
