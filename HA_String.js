@@ -19,7 +19,7 @@ function lengthofFlymeString(t) {
 lengthofFlymeString("   fly me   to   the moon  ")
 
 
-function isItAnangram(s1, s2) {
+function isItAnagram(s1, s2) {
     let str1 = s1.toLowerCase().replace(/\s/g, "")
     console.log(str1)
     let sortedStr1 = str1.split("").sort().join("")
@@ -30,11 +30,11 @@ function isItAnangram(s1, s2) {
     let sortedStr2 = str2.split("").sort().join("")
     console.log(sortedStr2)
     if (sortedStr1===sortedStr2) {
-        console.log("Given string is an Anangram")
+        console.log("Given string is an Anagram")
     } else {
-        console.log("Given string is not an Anangram")
+        console.log("Given string is not an Anagram")
     }
 } 
-isItAnangram("listen", "silent")
-isItAnangram("hello", "world")
-isItAnangram("dormitory", "dirty room")
+isItAnagram("listen", "silent")
+isItAnagram("hello", "world")
+isItAnagram("dormitory", "dirty room")
