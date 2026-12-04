@@ -1,6 +1,6 @@
 function palindrome(str){
     console.log("OriginalString without process:", str)
-    str = str.toLowerCase()
+    str = str.toLowerCase().replace(/\s/g, "");
     
     let str1 = str.split("").reverse().join("")
     console.log("OriginalString with process:", str);
@@ -12,5 +12,6 @@ function palindrome(str){
     }
 }
 //palindrome("madam")
-palindrome("MaDam")
+//palindrome("MaDam")
 //palindrome("testleaf")
+palindrome("nurses run");
