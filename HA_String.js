@@ -15,7 +15,6 @@ function lengthofFlymeString(t) {
     console.log(words.length)
     let lastword = words[words.length - 1]
     console.log(lastword.length)
-
 } 
 lengthofFlymeString("   fly me   to   the moon  ")
 
@@ -35,8 +34,6 @@ function isItAnangram(s1, s2) {
     } else{
         console.log("Given string is not an Anangram")
     }
-
-
 } 
 isItAnangram("listen", "silent")
 isItAnangram("hello", "world")
