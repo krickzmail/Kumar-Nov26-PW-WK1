@@ -9,14 +9,14 @@ function lengthOfLastWord(s) {
 lengthOfLastWord("Hello World")
 
 
-function lengthofFlymeString(t) {
+function findLastWordLength(t) {
     let words = t.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
     let lastword = words[words.length - 1]
     console.log(lastword.length)
 } 
-lengthofFlymeString("   fly me   to   the moon  ")
+findLastWordLength("   fly me   to   the moon  ")
 
 
 function isItAnagram(s1, s2) {
