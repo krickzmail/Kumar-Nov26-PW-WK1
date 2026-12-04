@@ -29,9 +29,9 @@ function isItAnangram(s1, s2) {
     console.log(str2)
     let sortstr2 = str2.split("").sort().join("")
     console.log(sortstr2)
-    if (sortstr1===sortstr2){
+    if (sortstr1===sortstr2) {
         console.log("Given string is an Anangram")
-    } else{
+    } else {
         console.log("Given string is not an Anangram")
     }
 } 
