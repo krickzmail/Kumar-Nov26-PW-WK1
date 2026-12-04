@@ -1,4 +1,4 @@
-function lengthofLastWords(s) {
+function lengthOfLastWord(s) {
     let words = s.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
@@ -6,7 +6,7 @@ function lengthofLastWords(s) {
     console.log(lastWord)
     console.log(lastWord.length)
 }
-lengthofLastWords("Hello World")
+lengthOfLastWord("Hello World")
 
 
 function lengthofFlymeString(t) {
@@ -22,14 +22,14 @@ lengthofFlymeString("   fly me   to   the moon  ")
 function isItAnangram(s1, s2) {
     let str1 = s1.toLowerCase().replace(/\s/g, "")
     console.log(str1)
-    let sortstr1 = str1.split("").sort().join("")
-    console.log(sortstr1)
+    let sortedStr1 = str1.split("").sort().join("")
+    console.log(sortedStr1)
 
     let str2 = s2.toLowerCase().replace(/\s/g, "")
     console.log(str2)
-    let sortstr2 = str2.split("").sort().join("")
-    console.log(sortstr2)
-    if (sortstr1===sortstr2) {
+    let sortedStr2 = str2.split("").sort().join("")
+    console.log(sortedStr2)
+    if (sortedStr1===sortedStr2) {
         console.log("Given string is an Anangram")
     } else {
         console.log("Given string is not an Anangram")
