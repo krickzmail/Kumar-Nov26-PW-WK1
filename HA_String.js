@@ -1,5 +1,4 @@
 function lengthofLastWords(s) {
-    //let words = s.split(" ")
     let words = s.trim().split(/\s+/)
     console.log(words)
     console.log(words.length)
