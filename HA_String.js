@@ -1,23 +1,9 @@
 function lengthOfLastWord(s) {
-    let words = s.trim().split(/\s+/)
-    console.log(words)
-    console.log(words.length)
-    let lastWord = words[words.length - 1] 
-    console.log(lastWord)
-    console.log(lastWord.length)
+    const words = s.trim().split(/\s+/);
+    return words[words.length - 1].length;
 }
-lengthOfLastWord("Hello World")
-
-
-function findLastWordLength(t) {
-    let words = t.trim().split(/\s+/)
-    console.log(words)
-    console.log(words.length)
-    let lastword = words[words.length - 1]
-    console.log(lastword.length)
-} 
-findLastWordLength("   fly me   to   the moon  ")
-
+console.log(lengthOfLastWord("Hello World"))
+console.log(lengthOfLastWord("   fly me   to   the moon  "))
 
 function isItAnagram(s1, s2) {
     let str1 = s1.toLowerCase().replace(/\s/g, "")
