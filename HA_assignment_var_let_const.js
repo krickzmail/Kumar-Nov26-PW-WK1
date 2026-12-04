@@ -18,7 +18,6 @@ function getBrowserVersion() {
         console.log("Inside block let: ", browserVersionlocallet) // let declared at function level, accessible throughout the function
         console.log("Inside block only: ", insideOnly);
     }
-    //browserVersionlocallet = "chrome456_extended" // reassigned since need to access it outside of the block
     console.log("Outside block, inside function var: ", browserVersionlocalvar)
     console.log("Outside block, inside function let: ", browserVersionlocallet)
 }
