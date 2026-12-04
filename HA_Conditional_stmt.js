@@ -23,4 +23,5 @@ function runTests(testType){
 }
 
 launchBrowser("ChroME")
+runTests("abc")
 runTests("ABC")
