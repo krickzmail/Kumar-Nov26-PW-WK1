@@ -7,7 +7,7 @@ function launchBrowser(browserName){
 }
 
 function runTests(testType){
-    switch(testType){
+    switch(testType.toLowerCase()){
         case "smoke":
             console.log("Running Smoke Tests")
             break
