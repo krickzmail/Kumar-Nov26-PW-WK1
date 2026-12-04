@@ -1,9 +1,9 @@
 function palindrome(str){
     console.log("OriginalString without process:", str)
-    const lowerStr = str.toLowerCase().replace(/\s/g, "");
+    const cleanStr = str.toLowerCase().replace(/\s/g, "");
     
-    let reversedStr = lowerStr.split("").reverse().join("")
-    console.log("OriginalString with process:", lowerStr);
+    let reversedStr = cleanStr.split("").reverse().join("")
+    console.log("OriginalString with process:", cleanStr);
     console.log("ReversedString:", reversedStr)
     if (str===reversedStr) {
         console.log("Given string is a palindrome")
