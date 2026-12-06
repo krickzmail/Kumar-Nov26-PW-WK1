@@ -16,13 +16,13 @@ function runTests(testType){
             console.log("Running Smoke Tests")
             break
         case "sanity":
-            console.log("Running sanity Tests")
+            console.log("Running Sanity Tests")
             break
         case "regression":
             console.log("Running Regression Tests")
             break
         default:
-            console.log("Unknown test type")
+            console.log("Unknown Test Type")
     }
 }
 
