@@ -1,13 +1,17 @@
 function launchBrowser(browserName){
-    if(browserName.toLowerCase() === "chrome"){
+    if (browserName.toLowerCase() === "chrome") {
         console.log("Launching Chrome Browser")
-    } else{
+    } else if (browserName.toLowerCase() === "edge") {
+        console.log("Launching edge Browser")
+    } else if (browserName.toLowerCase() === "firefox") {
+        console.log("Launching firefox Browser")
+    } else {
         console.log("Launching other Browser")
     }
 }
 
 function runTests(testType){
-    switch(testType.toLowerCase()){
+    switch (testType.toLowerCase()) {
         case "smoke":
             console.log("Running Smoke Tests")
             break
@@ -23,6 +27,9 @@ function runTests(testType){
 }
 
 launchBrowser("ChroME")
+launchBrowser("EdGe")
+launchBrowser("FiReFoX")
+launchBrowser("FiReFo")
 runTests("abc")
 runTests("ABC")
 runTests("smoKE")
