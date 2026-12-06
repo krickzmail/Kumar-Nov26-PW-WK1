@@ -25,3 +25,7 @@ function runTests(testType){
 launchBrowser("ChroME")
 runTests("abc")
 runTests("ABC")
+runTests("smoKE")
+runTests("sANitY")
+runTests("rEG")
+runTests("rEGressiON")
