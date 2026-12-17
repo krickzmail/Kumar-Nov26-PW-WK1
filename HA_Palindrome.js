@@ -1,9 +1,9 @@
-function palindrome(str){
+function isPalindrome(str){
     console.log("OriginalString without process:", str)
-    const cleanStr = str.toLowerCase().replace(/\s/g, "");
+    const cleanStr = str.toLowerCase().replace(/\s/g, "")
     
-    let reversedStr = cleanStr.split("").reverse().join("")
-    console.log("OriginalString with process:", cleanStr);
+    const reversedStr = cleanStr.split("").reverse().join("")
+    console.log("OriginalString with process:", cleanStr)
     console.log("ReversedString:", reversedStr)
     return cleanStr === reversedStr
     /* if (str===reversedStr) {
@@ -12,12 +12,12 @@ function palindrome(str){
         console.log("Given string is not a palindrome")
     } */
 }
-console.log("'madam' is a palindrome:", palindrome("madam"))
-console.log("'MaDam' is a palindrome:", palindrome("MaDam"))
-console.log("'testleaf' is a palindrome:", palindrome("testleaf"))
-console.log("'nurses run' is a palindrome:", palindrome("nurses run"))
+console.log("'madam' is a palindrome:", isPalindrome("madam"))
+console.log("'MaDam' is a palindrome:", isPalindrome("MaDam"))
+console.log("'testleaf' is a palindrome:", isPalindrome("testleaf"))
+console.log("'nurses run' is a palindrome:", isPalindrome("nurses run"))
 
-/* palindrome("madam")
-palindrome("MaDam")
-palindrome("testleaf")
-palindrome("nurses run") */
+/* isPalindrome("madam")
+isPalindrome("MaDam")
+isPalindrome("testleaf")
+isPalindrome("nurses run") */
