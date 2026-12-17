@@ -1,9 +1,10 @@
 function launchBrowser(browserName){
-    if (browserName.toLowerCase() === "chrome") {
+    let cleanBrowserName = browserName.toLowerCase()
+    if (cleanBrowserName === "chrome") {
         console.log("Launching Chrome Browser")
-    } else if (browserName.toLowerCase() === "edge") {
+    } else if (cleanBrowserName === "edge") {
         console.log("Launching edge Browser")
-    } else if (browserName.toLowerCase() === "firefox") {
+    } else if (cleanBrowserName === "firefox") {
         console.log("Launching firefox Browser")
     } else {
         console.log("Launching other Browser")
